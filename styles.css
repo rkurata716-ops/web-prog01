@@ -12,3 +12,70 @@ body{
 img{
     max-width: 100%;
 }
+
+/* Class selectors */
+.home-header{
+    text-align: center;
+    padding: 20px 0;
+    border-bottom: 2px solid #c53d3d;
+    margin-bottom: 30px;
+}
+
+.filter-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card{
+    max-width: 320px;
+    position: relative;
+    cursor: pointer;
+}
+
+.card .card-title,
+.card .card-tag {
+    opacity: 0;
+    bottom: 0;
+    color: white;
+    position: absolute;
+    bottom: 12px;
+    color: white;
+    font-size: 10px;
+    font-weight: normal;
+    transition: all 450ms ease-in-out;
+}
+
+.card .card-title {
+    left: 12px;
+}
+
+.card .card-tag {
+    right: 12px;
+}
+
+.card:hover .card-title,
+.card:hover .card-tag {
+    opacity: 1;
+    transition: all 450ms ease-in-out;
+}
+
+.card:hover:before {
+    opacity: 1;
+    transition: all 450ms ease-in-out;
+}
+
+.card:before {
+    content: "";
+    position: absolute;
+    opacity: 0;
+    inset: 0;
+    background-color:black;
+    background: linear-gradient(
+        0deg,
+        rgb(32, 38, 40) 0%,
+        rgba(77, 72, 24, 0.35) 100%
+    );
+    transition: all 450ms ease-in-out;
+}
