@@ -14,6 +14,22 @@ const images = [
      title: "Black Chess Knight",
      tag: "Chess Piece"
     },
+    {
+     src: "https://t3.ftcdn.net/jpg/08/42/47/84/360_F_842478487_uDdSyRNAglAg7CYQEHEWMUoSWOk8lhdJ.jpg",
+     title: "White Chess Knight",
+     tag: "Chess Piece"
+    }
 ];
 
-console.log(images);
+images.forEach((image) => {
+    document.querySelector(".filter-container").innerHTML += `
+        <article class="card">
+        <img
+                src="${image.src}"
+                alt="${image.title}"
+             />
+            <h3 class="card-title">${image.title}</h3>
+            <span class="card-tag">${image.tag}</span>
+        </article>
+    `;
+});
